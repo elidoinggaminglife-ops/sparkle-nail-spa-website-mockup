@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sparkle Nail Spa | Nail Salon on Two Notch Rd, Columbia SC 29229</title>
+<meta name="description" content="Pedicures, gel manicures, dip powder, acrylics, waxing and lashes at Sparkle Nail Spa, 10136 Two Notch Rd, Columbia SC. Open 7 days. Book online or call (803) 865-1414.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#2B2728; --ink2:#4A4446; --muted:#7A7072;
+  --blush:#F8ECEC; --blush2:#F1DADB; --rose:#C9506A; --rose-d:#A83C55;
+  --gold:#B5892F; --gold-l:#E8D3A2; --paper:#FFFCFA; --line:#EBDCDC;
+  --r:18px; --sh:0 10px 30px -12px rgba(80,30,40,.25);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:Jost,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;font-size:16px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;letter-spacing:-.01em}
+h2{font-size:clamp(2.1rem,4vw,3.1rem)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.lead{color:var(--ink2);font-size:1.08rem;max-width:620px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;padding:.85em 1.5em;border-radius:999px;font-weight:600;font-size:.98rem;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:.2s;font-family:inherit;white-space:nowrap}
+.btn-rose{background:var(--rose);color:#fff}
+.btn-rose:hover{background:var(--rose-d)}
+.btn-line{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn-line:hover{background:var(--ink);color:#fff}
+.btn-light{background:#fff;color:var(--ink)}
+.btn svg{width:18px;height:18px}
+section{padding:88px 0}
+.hide-sm{}
+[hidden]{display:none!important}
+
+/* status bar */
+.status{background:var(--ink);color:#F3E6E6;font-size:.86rem}
+.status .wrap{display:flex;gap:22px;align-items:center;justify-content:space-between;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+.status a{text-decoration:none}
+.badge{display:inline-flex;align-items:center;gap:8px;font-weight:600}
+.dot{width:9px;height:9px;border-radius:50%;background:#7BD88F;box-shadow:0 0 0 3px rgba(123,216,143,.25)}
+.badge.closed .dot{background:#F08A8A;box-shadow:0 0 0 3px rgba(240,138,138,.25)}
+.badge small{font-weight:400;opacity:.8;margin-left:2px}
+.status .meta{display:flex;gap:22px;opacity:.9}
+
+/* header */
+header{position:sticky;top:0;z-index:40;background:rgba(255,252,250,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:28px;height:76px}
+.logo img{height:52px;width:auto}
+nav.main{display:flex;gap:26px;margin-left:auto;font-weight:500;font-size:.96rem}
+nav.main a{text-decoration:none;color:var(--ink2)}
+nav.main a:hover{color:var(--rose)}
+header .btn{padding:.7em 1.25em}
+
+/* hero */
+.hero{position:relative;padding:0;background:var(--blush)}
+.hero-grid{display:grid;grid-template-columns:1.02fr 1fr;min-height:620px}
+.hero-copy{padding:80px 56px 80px max(24px,calc((100vw - 1180px)/2 + 24px));display:flex;flex-direction:column;justify-content:center;gap:22px}
+.hero h1{font-size:clamp(2.7rem,5.4vw,4.6rem)}
+.hero h1 em{color:var(--rose);font-style:italic}
+.hero .lead{font-size:1.12rem}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42em .95em;font-size:.86rem;color:var(--ink2)}
+.chip b{color:var(--ink)}
+.hero-photo{position:relative;overflow:hidden}
+.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:45% 40%}
+.hero-photo .tag{position:absolute;left:24px;bottom:24px;background:rgba(255,255,255,.92);border-radius:14px;padding:12px 16px;font-size:.88rem;box-shadow:var(--sh);max-width:260px}
+.hero-photo .tag b{display:block;font-family:"Cormorant Garamond",serif;font-size:1.2rem}
+
+/* holiday */
+.holiday{background:linear-gradient(180deg,#fff 0,var(--paper) 100%)}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:38px;flex-wrap:wrap}
+.sec-head p{max-width:520px}
+.hol-grid{display:grid;grid-template-columns:1fr 1fr .9fr;gap:22px}
+.hol{border-radius:var(--r);padding:30px;position:relative;overflow:hidden;display:flex;flex-direction:column;gap:14px;border:1px solid var(--line)}
+.hol.gold{background:linear-gradient(150deg,#FBF4E4,#F3E4BE)}
+.hol.mint{background:linear-gradient(150deg,#FDF1F2,#F6D6DB)}
+.hol .price{font-family:"Cormorant Garamond",serif;font-size:2.6rem;font-weight:700;line-height:1}
+.hol h3{font-size:1.75rem}
+.hol ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.hol li{background:rgba(255,255,255,.75);border-radius:999px;padding:.28em .75em;font-size:.83rem}
+.hol .extra{font-size:.92rem;color:var(--ink2)}
+.hol .btn{margin-top:auto;align-self:flex-start}
+.ribbon{position:absolute;top:18px;right:18px;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;background:var(--ink);color:#fff;padding:.4em .8em;border-radius:999px}
+.hol.giftcard{background:var(--ink);color:#F6EDED;border:none}
+.hol.giftcard img{border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.hol.giftcard p{color:#D9CBCB;font-size:.95rem}
+
+/* finder */
+.finder{background:var(--blush)}
+.finder-grid{display:grid;grid-template-columns:330px 1fr;gap:28px;align-items:start}
+.panel{background:#fff;border-radius:var(--r);padding:26px;box-shadow:var(--sh)}
+.panel h3{font-size:1.45rem;margin-bottom:4px}
+.panel .hint{font-size:.88rem;color:var(--muted);margin-bottom:18px}
+.toggles{display:grid;gap:10px}
+.tog{display:flex;align-items:center;gap:12px;padding:11px 14px;border:1.5px solid var(--line);border-radius:12px;cursor:pointer;user-select:none;font-weight:500;transition:.15s}
+.tog input{appearance:none;width:20px;height:20px;border:1.5px solid #CDB9BB;border-radius:6px;display:grid;place-items:center;flex:none}
+.tog input:checked{background:var(--rose);border-color:var(--rose)}
+.tog input:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.tog:has(input:checked){border-color:var(--rose);background:#FDF5F6}
+.budget{margin-top:20px}
+.budget label{display:flex;justify-content:space-between;font-weight:600;font-size:.95rem}
+.budget output{color:var(--rose)}
+input[type=range]{width:100%;margin-top:10px;accent-color:var(--rose)}
+.reset{margin-top:16px;background:none;border:none;color:var(--muted);text-decoration:underline;cursor:pointer;font:inherit;font-size:.88rem}
+.pedis{display:grid;gap:12px}
+.pedi{background:#fff;border-radius:16px;padding:18px 22px;display:grid;grid-template-columns:1fr auto;gap:6px 20px;align-items:center;border:1.5px solid transparent;transition:.2s}
+.pedi.dim{opacity:.38;filter:grayscale(.6)}
+.pedi.best{border-color:var(--gold);box-shadow:var(--sh)}
+.pedi h4{font-family:"Cormorant Garamond",serif;font-size:1.45rem;font-weight:700;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.pedi .pp{font-family:"Cormorant Garamond",serif;font-size:1.7rem;font-weight:700;text-align:right}
+.pedi .feat{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px}
+.pedi .feat span{font-size:.8rem;border:1px solid var(--line);border-radius:999px;padding:.18em .65em;color:var(--ink2)}
+.pedi .feat span.on{background:#FDF0F2;border-color:#EBB9C3;color:var(--rose-d)}
+.flag{font-family:Jost,sans-serif;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;padding:.3em .7em;border-radius:999px;background:var(--blush2);color:var(--rose-d)}
+.flag.gold{background:var(--gold-l);color:#7A5A16}
+.flag.pick{background:var(--gold);color:#fff}
+.noresult{background:#fff;border-radius:16px;padding:22px;text-align:center;color:var(--ink2)}
+.gelnote{font-size:.9rem;color:var(--ink2);margin-top:14px}
+
+/* menu */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.tab{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:.6em 1.1em .6em .7em;font:inherit;font-weight:500;cursor:pointer;display:flex;align-items:center;gap:8px;color:var(--ink2)}
+.tab img{width:30px;height:30px}
+.tab[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.menu-tools{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.gel-switch{display:flex;align-items:center;gap:10px;font-weight:500;cursor:pointer}
+.gel-switch input{appearance:none;width:44px;height:26px;border-radius:999px;background:#E2D3D4;position:relative;cursor:pointer;transition:.2s}
+.gel-switch input::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:.2s;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.gel-switch input:checked{background:var(--rose)}
+.gel-switch input:checked::after{left:21px}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:14px 34px}
+.item{padding:18px 0;border-bottom:1px dashed var(--line)}
+.item .top{display:flex;align-items:baseline;gap:10px}
+.item h4{font-size:1.06rem;font-weight:600}
+.item .lead-dots{flex:1;border-bottom:1.5px dotted #D8C6C7;transform:translateY(-4px)}
+.item .pr{font-weight:600;white-space:nowrap}
+.item .pr s{color:var(--muted);font-weight:400;margin-right:6px}
+.item p{font-size:.92rem;color:var(--ink2);margin-top:6px}
+.item .tags{margin-top:8px;display:flex;gap:6px;flex-wrap:wrap}
+.menu-cta{margin-top:30px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;color:var(--ink2)}
+
+/* work */
+.work{background:var(--ink);color:#F5EAEA}
+.work h2{color:#fff}
+.work .lead{color:#D9C9C9}
+.work-grid{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr;gap:16px;margin-top:38px;height:560px}
+.work-grid figure{border-radius:var(--r);overflow:hidden;position:relative}
+.work-grid figure:first-child{grid-row:1/3}
+.work-grid img{width:100%;height:100%;object-fit:cover}
+.work-grid figcaption{position:absolute;left:14px;bottom:14px;background:rgba(43,39,40,.78);padding:6px 12px;border-radius:999px;font-size:.82rem}
+.ig{margin-top:22px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+
+/* reviews */
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rev{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;gap:14px}
+.stars{color:var(--gold);letter-spacing:3px;font-size:1.05rem}
+.rev blockquote{font-family:"Cormorant Garamond",serif;font-size:1.28rem;line-height:1.35;color:var(--ink)}
+.rev cite{font-style:normal;font-weight:600;margin-top:auto;font-size:.95rem}
+.rev cite span{display:block;font-weight:400;color:var(--muted);font-size:.84rem}
+
+/* gift */
+.gift{background:var(--blush)}
+.gift-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:48px;align-items:center}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.cards button{border:3px solid transparent;border-radius:12px;padding:0;background:none;cursor:pointer;overflow:hidden;transition:.2s}
+.cards button[aria-pressed=true]{border-color:var(--rose);transform:translateY(-3px);box-shadow:var(--sh)}
+.cards img{border-radius:9px}
+.gift-preview{margin-top:16px;border-radius:14px;overflow:hidden;box-shadow:var(--sh)}
+.amounts{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 6px}
+.amt{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:.5em 1em;font:inherit;font-weight:600;cursor:pointer}
+.amt[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.amt-note{font-size:.9rem;color:var(--ink2);min-height:1.5em}
+
+/* visit */
+.visit-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px}
+.vcard{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.vcard h3{font-size:1.5rem;margin-bottom:12px}
+.hours{width:100%;border-collapse:collapse;font-size:.96rem}
+.hours td{padding:7px 0;border-bottom:1px solid #F3E9E9}
+.hours td:last-child{text-align:right}
+.hours tr.today td{font-weight:600;color:var(--rose-d)}
+.hours tr.today td:first-child::after{content:" · today";font-weight:400;font-size:.82rem;color:var(--muted)}
+.vcard p{color:var(--ink2);margin-bottom:12px}
+.vlinks{display:grid;gap:10px;margin-top:6px}
+.vlinks a{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:500;padding:10px 14px;border:1px solid var(--line);border-radius:12px}
+.vlinks a:hover{border-color:var(--rose);color:var(--rose)}
+.vlinks svg{width:18px;height:18px;flex:none}
+.hiring{margin-top:22px;background:var(--ink);color:#F4E9E9;border-radius:var(--r);padding:22px 28px;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.hiring b{font-family:"Cormorant Garamond",serif;font-size:1.4rem;color:#fff;font-weight:600}
+
+footer{background:#1F1C1D;color:#BFB2B3;padding:40px 0 110px;font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer img{height:42px;filter:brightness(0) invert(1);opacity:.85}
+
+/* mobile bar */
+.mbar{display:none}
+.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;font-size:.92rem;opacity:0;visibility:hidden;pointer-events:none;transition:.25s;z-index:60;max-width:90vw;text-align:center}
+.toast.show{opacity:1;visibility:visible}
+
+@media (max-width:1000px){
+  nav.main{display:none}
+  header .btn{margin-left:auto}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-photo{height:380px;order:-1}
+  .hero-copy{padding:40px 24px 48px}
+  .hol-grid{grid-template-columns:1fr 1fr}
+  .hol.giftcard{grid-column:1/-1}
+  .finder-grid{grid-template-columns:1fr}
+  .revs{grid-template-columns:1fr}
+  .gift-grid{grid-template-columns:1fr}
+  .visit-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .hide-sm{display:none!important}
+  section{padding:60px 0}
+  .wrap{padding:0 18px}
+  .status .meta{display:none}
+  .status .wrap{justify-content:center}
+  header .wrap{height:64px}
+  .logo img{height:42px}
+  header .btn{padding:.6em 1em;font-size:.9rem}
+  .hero-photo{height:230px}
+  .hero-copy{padding:30px 18px 40px;gap:18px}
+  .hero-photo .tag{left:14px;bottom:14px;right:14px;max-width:none}
+  .hero-ctas .btn{flex:1}
+  .hol-grid{grid-template-columns:1fr}
+  .items{grid-template-columns:1fr}
+  .tab{padding:.5em .9em .5em .55em;font-size:.92rem}
+  .tab img{width:24px;height:24px}
+  .work-grid{grid-template-columns:1fr 1fr;grid-template-rows:260px 180px;height:auto}
+  .work-grid figure:first-child{grid-row:auto;grid-column:1/-1}
+  .visit-grid{grid-template-columns:1fr}
+  .pedi{padding:16px 16px}
+  .pedi h4{font-size:1.3rem}
+  .mbar{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(255,252,250,.97);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+  .mbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-decoration:none;font-size:.78rem;font-weight:600;border-radius:12px;padding:8px 4px;color:var(--ink)}
+  .mbar a svg{width:20px;height:20px}
+  .mbar a.primary{background:var(--rose);color:#fff;flex-direction:row;gap:8px;font-size:.95rem}
+}
+</style>
+</head>
+<body>
+
+<div class="status">
+  <div class="wrap">
+    <span class="badge" id="badge"><span class="dot"></span><span id="badge-t">Open</span><small id="badge-s"></small></span>
+    <div class="meta">
+      <a href="https://maps.app.goo.gl/71wzR2ggqxR2nPL5A" target="_blank" rel="noopener">10136 Two Notch Rd, Ste 105C · Columbia, SC 29229</a>
+      <a href="tel:+18038651414">(803) 865-1414</a>
+    </div>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="Sparkle Nail Spa home"><img src="img/logo.png" alt="Sparkle Nail Spa"></a>
+    <nav class="main" aria-label="Main">
+      <a href="#holiday">Holiday</a>
+      <a href="#finder">Pedicures</a>
+      <a href="#menu">Services &amp; prices</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#gift">Gift cards</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="btn btn-rose" href="https://booking.clickaio.com/sparkle-nail-spa" target="_blank" rel="noopener">Book now</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">Nail salon · Northeast Columbia</span>
+      <h1>Treat yourself to a little <em>sparkle</em>.</h1>
+      <p class="lead">Pedicures, gel manicures, dip powder, acrylics, waxing and lashes on Two Notch Road, in a clean, relaxing salon where nobody rushes you out the door.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-rose" href="https://booking.clickaio.com/sparkle-nail-spa" target="_blank" rel="noopener">Book an appointment</a>
+        <a class="btn btn-line" href="tel:+18038651414"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>(803) 865-1414</a>
+      </div>
+      <div class="chips">
+        <span class="chip"><b>Open 7 days</b> a week</span>
+        <span class="chip">Pedicures from <b>$42</b></span>
+        <span class="chip">Gel polish add-on <b>$15</b></span>
+        <span class="chip"><b>E-gift cards</b> online</span>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="img/nails-blush.jpg" alt="Almond nails in soft blush with rhinestone accents, done at Sparkle Nail Spa">
+      <div class="tag"><b>“Never rushing to get you in and out.”</b>Chrystal B., customer review</div>
+    </div>
+  </div>
+</section>
+
+<section class="holiday" id="holiday">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">Holiday pedicures · this season</span>
+        <h2>Two festive treats for tired feet</h2>
+      </div>
+      <p class="lead">Golden luxury or a peppermint spa with hot chocolate. Add gel polish to either for $15.</p>
+    </div>
+    <div class="hol-grid">
+      <article class="hol gold">
+        <span class="ribbon">Holiday</span>
+        <div class="price">$85</div>
+        <h3>Sparkle Golden Pedicure</h3>
+        <ul><li>Golden salt soak</li><li>Golden sugar scrub</li><li>Hydrating mask</li><li>Oil &amp; hot stone massage</li><li>Paraffin wax</li><li>Warm candle massage</li><li>Neck wrap</li><li>Hand massage</li></ul>
+        <p class="extra">Nail, cuticle and callus care, warm towel wrap and your polish color of choice.</p>
+        <a class="btn btn-line" href="https://booking.clickaio.com/sparkle-nail-spa" target="_blank" rel="noopener">Book the Golden</a>
+      </article>
+      <article class="hol mint">
+        <span class="ribbon">Holiday</span>
+        <div class="price">$78</div>
+        <h3>Peppermint Pedicure</h3>
+        <ul><li>Warm jelly soak</li><li>Bath bomb</li><li>Peppermint collagen scrub</li><li>Mask &amp; hot stone massage</li><li>Paraffin wax</li><li>Peppermint collagen lotion</li></ul>
+        <p class="extra">☕ Comes with a hot chocolate and marshmallows. Polish of your choice.</p>
+        <a class="btn btn-line" href="https://booking.clickaio.com/sparkle-nail-spa" target="_blank" rel="noopener">Book the Peppermint</a>
+      </article>
+      <article class="hol giftcard">
+        <img src="img/gift-3.jpg" alt="Sparkle Nail Spa holiday gift card: A Gift That Sparkles Your Inner Self">
+        <h3 style="color:#fff">Last-minute gift?</h3>
+        <p>Send a Sparkle e-gift card in minutes, or pick one up at the front desk.</p>
+        <a class="btn btn-light" href="#gift">Choose a gift card</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="finder" id="finder">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">Pedicure finder</span>
+        <h2>Which pedicure is right for you?</h2>
+      </div>
+      <p class="lead">Seven pedicures, from a quick refresh to the full VIP. Pick what you want and we'll show the ones that include it.</p>
+    </div>
+    <div class="finder-grid">
+      <div class="panel">
+        <h3>I'd love…</h3>
+        <p class="hint">Tap any that matter to you.</p>
+        <div class="toggles" id="toggles">
+          <label class="tog"><input type="checkbox" value="stones"> Hot stone massage</label>
+          <label class="tog"><input type="checkbox" value="paraffin"> Paraffin wax</label>
+          <label class="tog"><input type="checkbox" value="mask"> A foot mask</label>
+          <label class="tog"><input type="checkbox" value="fruit"> Fresh fruit exfoliation</label>
+          <label class="tog"><input type="checkbox" value="neck"> Neck wrap</label>
+          <label class="tog"><input type="checkbox" value="candle"> Warm candle massage</label>
+        </div>
+        <div class="budget">
+          <label for="budget">Up to <output id="budget-o">$97</output></label>
+          <input type="range" id="budget" min="42" max="97" step="1" value="97">
+        </div>
+        <button class="reset" id="reset" type="button">Clear choices</button>
+      </div>
+      <div>
+        <div class="pedis" id="pedis"></div>
+        <p class="gelnote">Every pedicure comes with regular polish. Add gel for an instant dry and shine for $15.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">Services &amp; prices</span>
+        <h2>The full menu</h2>
+      </div>
+      <p class="lead">Every service and price in one place. Book online, or call and we'll find you a time.</p>
+    </div>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="menu-tools">
+      <label class="gel-switch" id="gelwrap"><input type="checkbox" id="gel"> Show pedicure prices with gel polish (+$15)</label>
+      <span id="count" style="color:var(--muted);font-size:.9rem"></span>
+    </div>
+    <div class="items" id="items" role="tabpanel"></div>
+    <div class="menu-cta">
+      <a class="btn btn-rose" href="https://booking.clickaio.com/sparkle-nail-spa" target="_blank" rel="noopener">Book online</a>
+      <span>Custom nail art is quoted at your appointment. Waxing: please avoid sun exposure 24 hours before and after.</span>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <span class="eyebrow">Recent work</span>
+    <h2>Fresh from the chair</h2>
+    <p class="lead" style="margin-top:10px">Real sets from the salon. There's plenty more on Instagram.</p>
+    <div class="work-grid">
+      <figure><img src="img/nails-blush.jpg" alt="Blush almond nails with rhinestones" loading="lazy"><figcaption>Blush almond with rhinestones</figcaption></figure>
+      <figure><img src="img/nails-art.jpg" alt="Nude nails with black floral nail art and gold charms" loading="lazy"><figcaption>Floral art with gold charms</figcaption></figure>
+      <figure><img src="img/nails-french-art.jpg" alt="French tips with black line art" loading="lazy"><figcaption>French tips with line art</figcaption></figure>
+    </div>
+    <div class="ig">
+      <a class="btn btn-light" href="https://www.instagram.com/sparklenailspa/" target="_blank" rel="noopener">See more on Instagram @sparklenailspa</a>
+      <a class="btn btn-line" style="border-color:#fff;color:#fff" href="https://www.facebook.com/sparklenailspasc/" target="_blank" rel="noopener">Facebook</a>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">Reviews</span>
+        <h2>“My go-to nail salon”</h2>
+      </div>
+    </div>
+    <div class="revs">
+      <figure class="rev">
+        <div class="stars">★★★★★</div>
+        <blockquote>“I always have the best experience when I visit. Hannah is the best at what she does… Never rushing to get you in and out. I’ve been going for years and haven’t found any other shop that I like as much as Sparkle Nails.”</blockquote>
+        <cite>Chrystal Baker<span>Customer for years</span></cite>
+      </figure>
+      <figure class="rev">
+        <div class="stars">★★★★★</div>
+        <blockquote>“I found a pic on Pinterest that I loved and she matched it almost perfectly… It has now been almost 2 weeks and the charm is still very well secured. 10/10 highly recommend them for all your nail and waxing needs.”</blockquote>
+        <cite>Brooke McLendon<span>Visiting Columbia</span></cite>
+      </figure>
+      <figure class="rev">
+        <div class="stars">★★★★★</div>
+        <blockquote>“10/10 recommend Sparkle Nails. I’ve had nothing but good quality experiences. Staff is kind and knowledgeable. The environment is clean and refreshed.”</blockquote>
+        <cite>Sydney Phillips</cite>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="gift" id="gift">
+  <div class="wrap gift-grid">
+    <div>
+      <span class="eyebrow">Gift cards</span>
+      <h2>A gift that sparkles</h2>
+      <p class="lead" style="margin-top:12px">Buy an e-gift card online and it's sent straight to their inbox, or pick up a card at the salon.</p>
+      <div class="amounts" id="amounts">
+        <button class="amt" type="button" data-v="42">$42</button>
+        <button class="amt" type="button" data-v="65" aria-pressed="true">$65</button>
+        <button class="amt" type="button" data-v="85">$85</button>
+        <button class="amt" type="button" data-v="100">$100</button>
+      </div>
+      <p class="amt-note" id="amt-note"></p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:14px">
+        <a class="btn btn-rose" href="https://squareup.com/gift/MLC7BAA4Y9C11/order" target="_blank" rel="noopener">Buy an e-gift card</a>
+        <a class="btn btn-line" href="tel:+18038651414">Call the salon</a>
+      </div>
+    </div>
+    <div>
+      <div class="cards" id="cards">
+        <button type="button" data-i="3" aria-pressed="true" aria-label="Holiday design"><img src="img/gift-3.jpg" alt=""></button>
+        <button type="button" data-i="1" aria-pressed="false" aria-label="Red bow design"><img src="img/gift-1.jpg" alt=""></button>
+        <button type="button" data-i="2" aria-pressed="false" aria-label="Spa design"><img src="img/gift-2.jpg" alt=""></button>
+      </div>
+      <div class="gift-preview"><img id="gift-big" src="img/gift-3.jpg" alt="Selected gift card design"></div>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">Visit</span>
+        <h2>Come see us on Two Notch</h2>
+      </div>
+    </div>
+    <div class="visit-grid">
+      <div class="vcard">
+        <h3>Hours</h3>
+        <table class="hours" id="hours"></table>
+      </div>
+      <div class="vcard">
+        <h3>Find us</h3>
+        <p>10136 Two Notch Rd, Ste 105C<br>Columbia, SC 29229</p>
+        <div class="vlinks">
+          <a href="https://maps.app.goo.gl/71wzR2ggqxR2nPL5A" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Get directions</a>
+          <a href="tel:+18038651414"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>(803) 865-1414</a>
+          <a href="mailto:info@SparkleNailSpaSC.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>info@SparkleNailSpaSC.com</a>
+        </div>
+      </div>
+      <div class="vcard">
+        <h3>Ready when you are</h3>
+        <p>Book online any time. Prefer to talk? Call during opening hours and we'll find you a spot.</p>
+        <div class="vlinks">
+          <a href="https://booking.clickaio.com/sparkle-nail-spa" target="_blank" rel="noopener" style="background:var(--rose);color:#fff;border-color:var(--rose)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book an appointment</a>
+          <a href="https://www.instagram.com/sparklenailspa/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Instagram</a>
+          <a href="https://www.facebook.com/sparklenailspasc/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>Facebook</a>
+        </div>
+      </div>
+    </div>
+    <div class="hiring">
+      <div><b>Now hiring:</b> nail technicians and receptionists.</div>
+      <span>Stop by the salon to learn more.</span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="img/logo.png" alt="Sparkle Nail Spa">
+    <span>10136 Two Notch Rd, Ste 105C, Columbia, SC 29229 · (803) 865-1414</span>
+    <span>© <span id="yr">2026</span> Sparkle Nail Spa</span>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Quick actions">
+  <a class="primary" href="https://booking.clickaio.com/sparkle-nail-spa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book now</a>
+  <a href="tel:+18038651414"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call</a>
+  <a href="https://maps.app.goo.gl/71wzR2ggqxR2nPL5A" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Directions</a>
+</nav>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+/* ---------- hours & open badge (Columbia time) ---------- */
+const DAYS=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const HOURS={0:[11.5,16.5],1:[9.5,18.5],2:[9.5,18.5],3:[9.5,18.5],4:[9.5,18.5],5:[9.5,18.5],6:[9.5,18.5]};
+const fmt=h=>{const H=Math.floor(h),m=Math.round((h-H)*60),ap=H>=12?'pm':'am',h12=((H+11)%12)+1;return h12+(m?':'+String(m).padStart(2,'0'):'')+ap};
+function nowNY(){
+  const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+  const g=t=>p.find(x=>x.type===t).value;
+  const d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday'));
+  return {d,h:(+g('hour')%24)+(+g('minute'))/60};
+}
+function renderStatus(){
+  const {d,h}=nowNY(),[o,c]=HOURS[d];
+  const b=document.getElementById('badge'),t=document.getElementById('badge-t'),s=document.getElementById('badge-s');
+  if(h>=o&&h<c){b.classList.remove('closed');t.textContent='Open now';s.textContent='until '+fmt(c)+' today';}
+  else{
+    b.classList.add('closed');t.textContent='Closed now';
+    let nd=h<o?d:(d+1)%7;
+    s.textContent='opens '+(nd===d?'today':nd===(d+1)%7?'tomorrow':DAYS[nd])+' at '+fmt(HOURS[nd][0]);
+  }
+  const tb=document.getElementById('hours');tb.innerHTML='';
+  [1,2,3,4,5,6,0].forEach(i=>{const tr=document.createElement('tr');if(i===d)tr.className='today';tr.innerHTML=`<td>${DAYS[i]}</td><td>${fmt(HOURS[i][0])} – ${fmt(HOURS[i][1])}</td>`;tb.appendChild(tr)});
+}
+renderStatus();setInterval(renderStatus,60000);
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+/* ---------- pedicure finder ---------- */
+const FEAT={stones:'Hot stones',paraffin:'Paraffin wax',mask:'Foot mask',fruit:'Fresh fruit',neck:'Neck wrap',candle:'Candle massage'};
+const PEDIS=[
+  {n:'VIP Premium Signature',p:97,f:['stones','paraffin','fruit','neck','candle'],x:['Leg steam','Eye mask','Free mini lotion'],flag:['Our ultimate','gold']},
+  {n:'Sparkle Golden Pedicure',p:85,f:['stones','paraffin','mask','neck','candle'],x:['Hand massage'],flag:['Holiday','gold']},
+  {n:'Peppermint Pedicure',p:78,f:['stones','paraffin','mask'],x:['Bath bomb','Hot chocolate'],flag:['Holiday','gold']},
+  {n:'Tropical Paradise',p:75,f:['stones','paraffin','mask','fruit'],x:['Butter cream'],flag:['Customer favorite','']},
+  {n:'Coffee Indulgence',p:65,f:['stones','mask'],x:['Coffee scrub','Butter cream'],flag:['Best seller','']},
+  {n:'The Radiant Renewal',p:55,f:[],x:['Bath bomb & Himalayan salt soak','Cooling gel massage']},
+  {n:'Pedi-On-The-Go',p:42,f:[],x:['Lotion massage','Quick refresh']}
+];
+const pedisEl=document.getElementById('pedis'),budget=document.getElementById('budget'),bo=document.getElementById('budget-o');
+function renderPedis(){
+  const want=[...document.querySelectorAll('#toggles input:checked')].map(i=>i.value),max=+budget.value;
+  bo.textContent='$'+max;
+  const ok=PEDIS.filter(p=>p.p<=max&&want.every(w=>p.f.includes(w)));
+  const pick=(want.length||max<97)&&ok.length?ok.reduce((a,b)=>a.p<=b.p?a:b):null;
+  pedisEl.innerHTML='';
+  if(!ok.length){const d=document.createElement('div');d.className='noresult';d.textContent='No pedicure has all of that in this budget. Try raising the budget or unticking one.';pedisEl.appendChild(d);}
+  PEDIS.forEach(p=>{
+    const match=ok.includes(p);
+    const el=document.createElement('article');el.className='pedi'+(match?'':' dim')+(p===pick?' best':'');
+    const flags=(p===pick?'<span class="flag pick">Best match</span>':'')+(p.flag?`<span class="flag ${p.flag[1]}">${p.flag[0]}</span>`:'');
+    const feats=Object.keys(FEAT).filter(k=>p.f.includes(k)).map(k=>`<span class="${want.includes(k)?'on':''}">${FEAT[k]}</span>`).join('')+p.x.map(x=>`<span>${x}</span>`).join('');
+    el.innerHTML=`<h4>${p.n}${flags}</h4><div class="pp">$${p.p}</div><div class="feat">${feats}</div>`;
+    pedisEl.appendChild(el);
+  });
+}
+document.querySelectorAll('#toggles input').forEach(i=>i.addEventListener('change',renderPedis));
+budget.addEventListener('input',renderPedis);
+document.getElementById('reset').onclick=()=>{document.querySelectorAll('#toggles input').forEach(i=>i.checked=false);budget.value=97;renderPedis();};
+renderPedis();
+
+/* ---------- full menu ---------- */
+const MENU=[
+ {id:'pedi',t:'Pedicures',ic:'3-2',items:[
+  ['VIP Premium Signature','$97','Our ultimate experience: jelly soak, nail and callus care, luxury scrub, fruit exfoliation, neck wrap, leg steam, hot stones, paraffin wax, candle massage, eye mask, warm towel, butter cream, polish and a free mini lotion.',97],
+  ['Sparkle Golden Pedicure','$85','Golden salt soak, nail and cuticle care, callus treatment, golden sugar scrub, hydrating mask, warm towel wrap, oil and hot stone massages, paraffin wax, candle massage, neck wrap and hand massage. Polish of your choice.',85,'Holiday'],
+  ['Peppermint Pedicure','$78','Warm jelly soak, bath bomb, peppermint collagen scrub, mask and hot stone massage, paraffin wax, peppermint collagen lotion and polish of your choice. Comes with a hot chocolate and marshmallows.',78,'Holiday'],
+  ['Tropical Paradise','$75','Tropical soak, nail and cuticle care, callus care, sugar scrub, fresh-fruit exfoliation, tropical mask, hot-stone massage, paraffin wax, butter cream, warm towel and regular polish.',75,'Customer favorite'],
+  ['Coffee Indulgence','$65','Coffee soak, nail and cuticle care, callus care, coffee scrub and mask, hot-stone massage, butter cream, warm towel and regular polish.',65,'Best seller'],
+  ['The Radiant Renewal','$55','Bath bomb and Himalayan salt soak, nail and cuticle care, callus care, sugar scrub, cooling gel massage, warm towel and regular polish.',55],
+  ['Pedi-On-The-Go','$42','A refreshing essential: foot soak, nail and cuticle care, callus care, exfoliating scrub, lotion massage, warm towel and regular polish.',42]
+ ]},
+ {id:'mani',t:'Manicures',ic:'2-2',items:[
+  ['Natural Manicure','$30','For natural nails: cuticle care, trim and shape, finished with regular polish.'],
+  ['Gel Polish Manicure','$42','Cuticle trim and shape, then gel polish. Dries instantly, with 14 days of shine guaranteed and a wide range of colors.',0,'Most popular']
+ ]},
+ {id:'enh',t:'Nail enhancements',ic:'1-2',items:[
+  ['Dipping Powder','$52','Long nails or your current length. Soaked off every time, so no refills needed. Strong, vibrant and long-lasting.',0,'Most popular'],
+  ['Natural Powder Nail Set','Full set $57 · Refill $47','Thicker, stronger, longer nails, on your natural nails or with tips for extra length. Gel polish included.'],
+  ['Pink and White','Full set $67 · Refill $57','The “permanent French tip”: a soft pink base with bright white tips, in durable acrylic.'],
+  ['Ombre','Full set $62+','Two colors, blended.'],
+  ['Apres Gel-X','Full set $65','Soft-gel tips that soak off easily. No filing, no dust, no odor and no damage to natural nails.'],
+  ['Poly Gel','Full set $60 · Refill $55','A lightweight, flexible alternative to acrylic, on your natural nail or extended with a form.']
+ ]},
+ {id:'wax',t:'Waxing & lashes',ic:'4',items:[
+  ['Eyebrow Wax','$13','Upper and lower brow arch.',0,'Most popular'],
+  ['Lip Wax','$8','Upper lip.'],
+  ['Chin Wax','$11','Chin.'],
+  ['Brow Tint','$25','A semi-permanent tint to darken, define and shape your brows.'],
+  ['Tint and Wax','$35','Brow tint plus brow wax.'],
+  ['Strip Lashes','$20','A full band of temporary lashes along your natural lash line.'],
+  ['Cluster Lashes','$50','Small groups of lash fibers on a tiny, discreet band.'],
+  ['Mint Cluster','$60','Pre-segmented clusters with a subtle mint tint.'],
+  ['Classic Mint Individuals','$150','Single-strand extensions with a subtle mint tint, applied one by one.'],
+  ['Hybrid Mint Individuals','$170','A blend of classic strands and small volume fans, with a soft mint tint.'],
+  ['Refill Individuals','$65',''],
+  ['Bottom Lashes','$30','']
+ ]},
+ {id:'kids',t:'Kids',ic:'5',items:[
+  ['Princess Pedi','$28','Ages 7 and under. A real pedicure chair, with extra bling.'],
+  ['Princess Mani','$20','Ages 7 and under.']
+ ]},
+ {id:'add',t:'Add-ons',ic:'6',items:[
+  ['Gel polish','+$15','Add to any nail service for an instant dry and shine.'],
+  ['Extra massage','+$15 per 10 minutes',''],
+  ['Custom nail design','Quoted','Bring a photo and we’ll quote it at your appointment.']
+ ]}
+];
+const tabsEl=document.getElementById('tabs'),itemsEl=document.getElementById('items'),gel=document.getElementById('gel'),gelwrap=document.getElementById('gelwrap'),count=document.getElementById('count');
+let cur='pedi';
+MENU.forEach(c=>{
+  const b=document.createElement('button');b.className='tab';b.role='tab';b.type='button';b.dataset.id=c.id;
+  b.innerHTML=`<img src="img/icon-${c.ic}.png" alt="">${c.t}`;
+  b.onclick=()=>{cur=c.id;renderMenu()};tabsEl.appendChild(b);
+});
+function renderMenu(){
+  const c=MENU.find(x=>x.id===cur);
+  tabsEl.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.id===cur));
+  gelwrap.hidden=cur!=='pedi';
+  itemsEl.innerHTML='';
+  c.items.forEach(([n,pr,d,base,tag])=>{
+    const el=document.createElement('div');el.className='item';
+    let price=pr;
+    if(cur==='pedi'&&gel.checked&&base){price=`<s>$${base}</s>$${base+15} with gel`;}
+    el.innerHTML=`<div class="top"><h4>${n}</h4><span class="lead-dots"></span><span class="pr">${price}</span></div>${d?`<p>${d}</p>`:''}${tag?`<div class="tags"><span class="flag ${tag==='Holiday'?'gold':''}">${tag}</span></div>`:''}`;
+    itemsEl.appendChild(el);
+  });
+  count.textContent=c.items.length+' services';
+}
+gel.addEventListener('change',renderMenu);
+renderMenu();
+
+/* ---------- gift cards ---------- */
+document.querySelectorAll('#cards button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('#cards button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  document.getElementById('gift-big').src='img/gift-'+b.dataset.i+'.jpg';
+});
+const NOTES={42:'Covers a Pedi-On-The-Go or a Gel Polish Manicure.',65:'Covers a Coffee Indulgence pedicure or an Apres Gel-X full set.',85:'Covers the holiday Sparkle Golden Pedicure.',100:'Covers our VIP Premium Signature pedicure.'};
+function setAmt(v){document.querySelectorAll('#amounts .amt').forEach(a=>a.setAttribute('aria-pressed',a.dataset.v==v));document.getElementById('amt-note').textContent=NOTES[v];}
+document.querySelectorAll('#amounts .amt').forEach(a=>a.onclick=()=>setAmt(a.dataset.v));
+setAmt(65);
+</script>
+</body>
+</html>
